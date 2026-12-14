@@ -1,0 +1,6 @@
+# Copy to application-local.properties (git-ignored) and run with: mvn spring-boot:run -Dspring-boot.run.profiles=local
+DB_URL=jdbc:postgresql://<host>:5432/postgres?sslmode=require
+DB_USER=postgres.<project-ref>
+DB_PASSWORD=<db-password>
+SUPABASE_JWT_SECRET=<legacy-jwt-secret>
+#SUPABASE_JWKS_URL=https://<project-ref>.supabase.co/auth/v1/.well-known/jwks.json
